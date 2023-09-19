@@ -1,1 +1,1 @@
-Welcome to the pigallery2 wiki!
+Welcome to the pigallery2 wiki! test
